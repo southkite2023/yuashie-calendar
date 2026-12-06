@@ -15923,7 +15923,7 @@
           "provider": "anilist",
           "source_id": "214593:19",
           "url": "https://anilist.co/anime/214593",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -15955,7 +15955,7 @@
           "provider": "anilist",
           "source_id": "207191:10",
           "url": "https://anilist.co/anime/207191",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -15987,7 +15987,7 @@
           "provider": "anilist",
           "source_id": "204011:7",
           "url": "https://anilist.co/anime/204011",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16019,7 +16019,7 @@
           "provider": "anilist",
           "source_id": "160803:10",
           "url": "https://anilist.co/anime/160803",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16051,7 +16051,7 @@
           "provider": "anilist",
           "source_id": "206949:10",
           "url": "https://anilist.co/anime/206949",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16083,7 +16083,7 @@
           "provider": "anilist",
           "source_id": "209502:10",
           "url": "https://anilist.co/anime/209502",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16092,38 +16092,6 @@
       "updated_at": "2026-11-24T22:44:37Z",
       "anime": {
         "series_id": "anilist:209502",
-        "episode_id": "10",
-        "episode_label": "第 10 集",
-        "channel": "anilist-schedule"
-      }
-    },
-    {
-      "id": "917f80e3-ba8c-4304-8f83-44d14f0009df",
-      "category": "anime",
-      "event_type": "episode_airing",
-      "title": "Battle Spirits [Re] 絶界の空 · 第 10 集",
-      "description": "AniList 社区汇总的播出预告，可能调整；并非日本电视台官方首播保证。",
-      "status": "confirmed",
-      "schedule_state": "scheduled",
-      "time_kind": "datetime",
-      "start": "2026-12-08T23:00:00+09:00",
-      "end": null,
-      "timezone": "Asia/Tokyo",
-      "url": "https://anilist.co/anime/187990",
-      "sources": [
-        {
-          "provider": "anilist",
-          "source_id": "187990:10",
-          "url": "https://anilist.co/anime/187990",
-          "checked_at": "2026-12-06T08:08:06Z",
-          "authority": "aggregator"
-        }
-      ],
-      "revision": 0,
-      "created_at": "2026-11-24T22:44:37Z",
-      "updated_at": "2026-11-24T22:44:37Z",
-      "anime": {
-        "series_id": "anilist:187990",
         "episode_id": "10",
         "episode_label": "第 10 集",
         "channel": "anilist-schedule"
@@ -16147,7 +16115,7 @@
           "provider": "anilist",
           "source_id": "198727:9",
           "url": "https://anilist.co/anime/198727",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16179,7 +16147,7 @@
           "provider": "anilist",
           "source_id": "200294:10",
           "url": "https://anilist.co/anime/200294",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16211,7 +16179,7 @@
           "provider": "anilist",
           "source_id": "187316:10",
           "url": "https://anilist.co/anime/187316",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16243,7 +16211,7 @@
           "provider": "anilist",
           "source_id": "207329:10",
           "url": "https://anilist.co/anime/207329",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16275,7 +16243,7 @@
           "provider": "anilist",
           "source_id": "207809:23",
           "url": "https://anilist.co/anime/207809",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16307,7 +16275,7 @@
           "provider": "anilist",
           "source_id": "179876:9",
           "url": "https://anilist.co/anime/179876",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16339,7 +16307,7 @@
           "provider": "anilist",
           "source_id": "218008:19",
           "url": "https://anilist.co/anime/218008",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16371,7 +16339,7 @@
           "provider": "anilist",
           "source_id": "152677:10",
           "url": "https://anilist.co/anime/152677",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16403,7 +16371,7 @@
           "provider": "anilist",
           "source_id": "217282:8",
           "url": "https://anilist.co/anime/217282",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16435,7 +16403,7 @@
           "provider": "anilist",
           "source_id": "211778:10",
           "url": "https://anilist.co/anime/211778",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16467,7 +16435,7 @@
           "provider": "anilist",
           "source_id": "176314:10",
           "url": "https://anilist.co/anime/176314",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16499,7 +16467,7 @@
           "provider": "anilist",
           "source_id": "178868:10",
           "url": "https://anilist.co/anime/178868",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16531,7 +16499,7 @@
           "provider": "anilist",
           "source_id": "199068:11",
           "url": "https://anilist.co/anime/199068",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16563,7 +16531,7 @@
           "provider": "anilist",
           "source_id": "213068:10",
           "url": "https://anilist.co/anime/213068",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16595,7 +16563,7 @@
           "provider": "anilist",
           "source_id": "172192:10",
           "url": "https://anilist.co/anime/172192",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16627,7 +16595,7 @@
           "provider": "anilist",
           "source_id": "218942:11",
           "url": "https://anilist.co/anime/218942",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16659,7 +16627,7 @@
           "provider": "anilist",
           "source_id": "206401:11",
           "url": "https://anilist.co/anime/206401",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16691,7 +16659,7 @@
           "provider": "anilist",
           "source_id": "188034:10",
           "url": "https://anilist.co/anime/188034",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16723,7 +16691,7 @@
           "provider": "anilist",
           "source_id": "213805:11",
           "url": "https://anilist.co/anime/213805",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16755,7 +16723,7 @@
           "provider": "anilist",
           "source_id": "199594:10",
           "url": "https://anilist.co/anime/199594",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16787,7 +16755,7 @@
           "provider": "anilist",
           "source_id": "214593:20",
           "url": "https://anilist.co/anime/214593",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16819,7 +16787,7 @@
           "provider": "anilist",
           "source_id": "212144:11",
           "url": "https://anilist.co/anime/212144",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16851,7 +16819,7 @@
           "provider": "anilist",
           "source_id": "180136:24",
           "url": "https://anilist.co/anime/180136",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16883,7 +16851,7 @@
           "provider": "anilist",
           "source_id": "212503:10",
           "url": "https://anilist.co/anime/212503",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16915,7 +16883,7 @@
           "provider": "anilist",
           "source_id": "217577:11",
           "url": "https://anilist.co/anime/217577",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16947,7 +16915,7 @@
           "provider": "anilist",
           "source_id": "194207:11",
           "url": "https://anilist.co/anime/194207",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -16979,7 +16947,7 @@
           "provider": "anilist",
           "source_id": "158871:161",
           "url": "https://anilist.co/anime/158871",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17011,7 +16979,7 @@
           "provider": "anilist",
           "source_id": "165159:144",
           "url": "https://anilist.co/anime/165159",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17043,7 +17011,7 @@
           "provider": "anilist",
           "source_id": "216895:11",
           "url": "https://anilist.co/anime/216895",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17075,7 +17043,7 @@
           "provider": "anilist",
           "source_id": "195516:11",
           "url": "https://anilist.co/anime/195516",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17107,7 +17075,7 @@
           "provider": "anilist",
           "source_id": "205909:10",
           "url": "https://anilist.co/anime/205909",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17139,7 +17107,7 @@
           "provider": "anilist",
           "source_id": "204650:11",
           "url": "https://anilist.co/anime/204650",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17171,7 +17139,7 @@
           "provider": "anilist",
           "source_id": "203490:23",
           "url": "https://anilist.co/anime/203490",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17203,7 +17171,7 @@
           "provider": "anilist",
           "source_id": "178083:11",
           "url": "https://anilist.co/anime/178083",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17235,7 +17203,7 @@
           "provider": "anilist",
           "source_id": "214703:12",
           "url": "https://anilist.co/anime/214703",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17267,7 +17235,7 @@
           "provider": "anilist",
           "source_id": "212308:24",
           "url": "https://anilist.co/anime/212308",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17299,7 +17267,7 @@
           "provider": "anilist",
           "source_id": "183231:36",
           "url": "https://anilist.co/anime/183231",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17331,7 +17299,7 @@
           "provider": "anilist",
           "source_id": "214968:11",
           "url": "https://anilist.co/anime/214968",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17363,7 +17331,7 @@
           "provider": "anilist",
           "source_id": "216557:11",
           "url": "https://anilist.co/anime/216557",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17395,7 +17363,7 @@
           "provider": "anilist",
           "source_id": "209709:11",
           "url": "https://anilist.co/anime/209709",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17427,7 +17395,7 @@
           "provider": "anilist",
           "source_id": "966:1365",
           "url": "https://anilist.co/anime/966",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17459,7 +17427,7 @@
           "provider": "anilist",
           "source_id": "8687:945",
           "url": "https://anilist.co/anime/8687",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17491,7 +17459,7 @@
           "provider": "anilist",
           "source_id": "195571:10",
           "url": "https://anilist.co/anime/195571",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17523,7 +17491,7 @@
           "provider": "anilist",
           "source_id": "235:1223",
           "url": "https://anilist.co/anime/235",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17555,7 +17523,7 @@
           "provider": "anilist",
           "source_id": "212799:11",
           "url": "https://anilist.co/anime/212799",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17587,7 +17555,7 @@
           "provider": "anilist",
           "source_id": "195604:11",
           "url": "https://anilist.co/anime/195604",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17619,7 +17587,7 @@
           "provider": "anilist",
           "source_id": "199007:10",
           "url": "https://anilist.co/anime/199007",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17651,7 +17619,7 @@
           "provider": "anilist",
           "source_id": "209562:11",
           "url": "https://anilist.co/anime/209562",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17683,7 +17651,7 @@
           "provider": "anilist",
           "source_id": "203473:10",
           "url": "https://anilist.co/anime/203473",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17715,7 +17683,7 @@
           "provider": "anilist",
           "source_id": "191656:10",
           "url": "https://anilist.co/anime/191656",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17747,7 +17715,7 @@
           "provider": "anilist",
           "source_id": "209872:11",
           "url": "https://anilist.co/anime/209872",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17779,7 +17747,7 @@
           "provider": "anilist",
           "source_id": "202250:11",
           "url": "https://anilist.co/anime/202250",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17811,7 +17779,7 @@
           "provider": "anilist",
           "source_id": "204269:36",
           "url": "https://anilist.co/anime/204269",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17843,7 +17811,7 @@
           "provider": "anilist",
           "source_id": "218011:11",
           "url": "https://anilist.co/anime/218011",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17875,7 +17843,7 @@
           "provider": "anilist",
           "source_id": "213298:11",
           "url": "https://anilist.co/anime/213298",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17907,7 +17875,7 @@
           "provider": "anilist",
           "source_id": "185646:88",
           "url": "https://anilist.co/anime/185646",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17939,7 +17907,7 @@
           "provider": "anilist",
           "source_id": "202957:45",
           "url": "https://anilist.co/anime/202957",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -17971,7 +17939,7 @@
           "provider": "anilist",
           "source_id": "216860:11",
           "url": "https://anilist.co/anime/216860",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18003,7 +17971,7 @@
           "provider": "anilist",
           "source_id": "206523:37",
           "url": "https://anilist.co/anime/206523",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18035,7 +18003,7 @@
           "provider": "anilist",
           "source_id": "217787:11",
           "url": "https://anilist.co/anime/217787",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18067,7 +18035,7 @@
           "provider": "anilist",
           "source_id": "189123:10",
           "url": "https://anilist.co/anime/189123",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18099,7 +18067,7 @@
           "provider": "anilist",
           "source_id": "213657:10",
           "url": "https://anilist.co/anime/213657",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18131,7 +18099,7 @@
           "provider": "anilist",
           "source_id": "191788:11",
           "url": "https://anilist.co/anime/191788",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18163,7 +18131,7 @@
           "provider": "anilist",
           "source_id": "213658:10",
           "url": "https://anilist.co/anime/213658",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18195,7 +18163,7 @@
           "provider": "anilist",
           "source_id": "2406:2862",
           "url": "https://anilist.co/anime/2406",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18227,7 +18195,7 @@
           "provider": "anilist",
           "source_id": "186541:11",
           "url": "https://anilist.co/anime/186541",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18259,7 +18227,7 @@
           "provider": "anilist",
           "source_id": "202079:11",
           "url": "https://anilist.co/anime/202079",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18291,7 +18259,7 @@
           "provider": "anilist",
           "source_id": "209032:11",
           "url": "https://anilist.co/anime/209032",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18323,7 +18291,7 @@
           "provider": "anilist",
           "source_id": "209499:11",
           "url": "https://anilist.co/anime/209499",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18355,7 +18323,7 @@
           "provider": "anilist",
           "source_id": "206814:10",
           "url": "https://anilist.co/anime/206814",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18387,7 +18355,7 @@
           "provider": "anilist",
           "source_id": "200455:11",
           "url": "https://anilist.co/anime/200455",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18419,7 +18387,7 @@
           "provider": "anilist",
           "source_id": "185756:12",
           "url": "https://anilist.co/anime/185756",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18451,7 +18419,7 @@
           "provider": "anilist",
           "source_id": "205896:10",
           "url": "https://anilist.co/anime/205896",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18483,7 +18451,7 @@
           "provider": "anilist",
           "source_id": "199426:11",
           "url": "https://anilist.co/anime/199426",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18515,7 +18483,7 @@
           "provider": "anilist",
           "source_id": "209463:11",
           "url": "https://anilist.co/anime/209463",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18547,7 +18515,7 @@
           "provider": "anilist",
           "source_id": "211877:11",
           "url": "https://anilist.co/anime/211877",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18579,7 +18547,7 @@
           "provider": "anilist",
           "source_id": "217782:11",
           "url": "https://anilist.co/anime/217782",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18611,7 +18579,7 @@
           "provider": "anilist",
           "source_id": "208025:11",
           "url": "https://anilist.co/anime/208025",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18643,7 +18611,7 @@
           "provider": "anilist",
           "source_id": "218217:11",
           "url": "https://anilist.co/anime/218217",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18675,7 +18643,7 @@
           "provider": "anilist",
           "source_id": "214593:21",
           "url": "https://anilist.co/anime/214593",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18707,7 +18675,7 @@
           "provider": "anilist",
           "source_id": "207191:11",
           "url": "https://anilist.co/anime/207191",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18739,7 +18707,7 @@
           "provider": "anilist",
           "source_id": "204011:8",
           "url": "https://anilist.co/anime/204011",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18771,7 +18739,7 @@
           "provider": "anilist",
           "source_id": "160803:11",
           "url": "https://anilist.co/anime/160803",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18803,7 +18771,7 @@
           "provider": "anilist",
           "source_id": "206949:11",
           "url": "https://anilist.co/anime/206949",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18835,7 +18803,7 @@
           "provider": "anilist",
           "source_id": "209502:11",
           "url": "https://anilist.co/anime/209502",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18867,7 +18835,7 @@
           "provider": "anilist",
           "source_id": "200294:11",
           "url": "https://anilist.co/anime/200294",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18878,6 +18846,38 @@
         "series_id": "anilist:200294",
         "episode_id": "11",
         "episode_label": "第 11 集",
+        "channel": "anilist-schedule"
+      }
+    },
+    {
+      "id": "917f80e3-ba8c-4304-8f83-44d14f0009df",
+      "category": "anime",
+      "event_type": "episode_airing",
+      "title": "Battle Spirits [Re] 絶界の空 · 第 10 集",
+      "description": "AniList 社区汇总的播出预告，可能调整；并非日本电视台官方首播保证。",
+      "status": "confirmed",
+      "schedule_state": "scheduled",
+      "time_kind": "datetime",
+      "start": "2026-12-15T23:00:00+09:00",
+      "end": null,
+      "timezone": "Asia/Tokyo",
+      "url": "https://anilist.co/anime/187990",
+      "sources": [
+        {
+          "provider": "anilist",
+          "source_id": "187990:10",
+          "url": "https://anilist.co/anime/187990",
+          "checked_at": "2026-12-06T20:54:34Z",
+          "authority": "aggregator"
+        }
+      ],
+      "revision": 1,
+      "created_at": "2026-11-24T22:44:37Z",
+      "updated_at": "2026-12-06T20:54:34Z",
+      "anime": {
+        "series_id": "anilist:187990",
+        "episode_id": "10",
+        "episode_label": "第 10 集",
         "channel": "anilist-schedule"
       }
     },
@@ -18931,7 +18931,7 @@
           "provider": "anilist",
           "source_id": "198727:10",
           "url": "https://anilist.co/anime/198727",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18963,7 +18963,7 @@
           "provider": "anilist",
           "source_id": "187316:11",
           "url": "https://anilist.co/anime/187316",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -18995,7 +18995,7 @@
           "provider": "anilist",
           "source_id": "207329:11",
           "url": "https://anilist.co/anime/207329",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19027,7 +19027,7 @@
           "provider": "anilist",
           "source_id": "207809:24",
           "url": "https://anilist.co/anime/207809",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19059,7 +19059,7 @@
           "provider": "anilist",
           "source_id": "179876:10",
           "url": "https://anilist.co/anime/179876",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19091,7 +19091,7 @@
           "provider": "anilist",
           "source_id": "152677:11",
           "url": "https://anilist.co/anime/152677",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19123,7 +19123,7 @@
           "provider": "anilist",
           "source_id": "217282:9",
           "url": "https://anilist.co/anime/217282",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19155,7 +19155,7 @@
           "provider": "anilist",
           "source_id": "176314:11",
           "url": "https://anilist.co/anime/176314",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19187,7 +19187,7 @@
           "provider": "anilist",
           "source_id": "211778:11",
           "url": "https://anilist.co/anime/211778",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19219,7 +19219,7 @@
           "provider": "anilist",
           "source_id": "178868:11",
           "url": "https://anilist.co/anime/178868",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19251,7 +19251,7 @@
           "provider": "anilist",
           "source_id": "199068:12",
           "url": "https://anilist.co/anime/199068",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19283,7 +19283,7 @@
           "provider": "anilist",
           "source_id": "213068:11",
           "url": "https://anilist.co/anime/213068",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19315,7 +19315,7 @@
           "provider": "anilist",
           "source_id": "172192:11",
           "url": "https://anilist.co/anime/172192",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19347,7 +19347,7 @@
           "provider": "anilist",
           "source_id": "218942:12",
           "url": "https://anilist.co/anime/218942",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19379,7 +19379,7 @@
           "provider": "anilist",
           "source_id": "206401:12",
           "url": "https://anilist.co/anime/206401",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19411,7 +19411,7 @@
           "provider": "anilist",
           "source_id": "188034:11",
           "url": "https://anilist.co/anime/188034",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19443,7 +19443,7 @@
           "provider": "anilist",
           "source_id": "213805:12",
           "url": "https://anilist.co/anime/213805",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19475,7 +19475,7 @@
           "provider": "anilist",
           "source_id": "199594:11",
           "url": "https://anilist.co/anime/199594",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19507,7 +19507,7 @@
           "provider": "anilist",
           "source_id": "214593:22",
           "url": "https://anilist.co/anime/214593",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19539,7 +19539,7 @@
           "provider": "anilist",
           "source_id": "212144:12",
           "url": "https://anilist.co/anime/212144",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19571,7 +19571,7 @@
           "provider": "anilist",
           "source_id": "180136:25",
           "url": "https://anilist.co/anime/180136",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19603,7 +19603,7 @@
           "provider": "anilist",
           "source_id": "212503:11",
           "url": "https://anilist.co/anime/212503",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19635,7 +19635,7 @@
           "provider": "anilist",
           "source_id": "217577:12",
           "url": "https://anilist.co/anime/217577",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19667,7 +19667,7 @@
           "provider": "anilist",
           "source_id": "194207:12",
           "url": "https://anilist.co/anime/194207",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19699,7 +19699,7 @@
           "provider": "anilist",
           "source_id": "158871:162",
           "url": "https://anilist.co/anime/158871",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19731,7 +19731,7 @@
           "provider": "anilist",
           "source_id": "165159:145",
           "url": "https://anilist.co/anime/165159",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19763,7 +19763,7 @@
           "provider": "anilist",
           "source_id": "216895:12",
           "url": "https://anilist.co/anime/216895",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19795,7 +19795,7 @@
           "provider": "anilist",
           "source_id": "186742:10",
           "url": "https://anilist.co/anime/186742",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19827,7 +19827,7 @@
           "provider": "anilist",
           "source_id": "195516:12",
           "url": "https://anilist.co/anime/195516",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19859,7 +19859,7 @@
           "provider": "anilist",
           "source_id": "205909:11",
           "url": "https://anilist.co/anime/205909",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19891,7 +19891,7 @@
           "provider": "anilist",
           "source_id": "204650:12",
           "url": "https://anilist.co/anime/204650",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19923,7 +19923,7 @@
           "provider": "anilist",
           "source_id": "203490:24",
           "url": "https://anilist.co/anime/203490",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19955,7 +19955,7 @@
           "provider": "anilist",
           "source_id": "178083:12",
           "url": "https://anilist.co/anime/178083",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -19987,7 +19987,7 @@
           "provider": "anilist",
           "source_id": "214703:13",
           "url": "https://anilist.co/anime/214703",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -20019,7 +20019,7 @@
           "provider": "anilist",
           "source_id": "214968:12",
           "url": "https://anilist.co/anime/214968",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -20051,7 +20051,7 @@
           "provider": "anilist",
           "source_id": "216557:12",
           "url": "https://anilist.co/anime/216557",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -20083,7 +20083,7 @@
           "provider": "anilist",
           "source_id": "209709:12",
           "url": "https://anilist.co/anime/209709",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -20115,7 +20115,7 @@
           "provider": "anilist",
           "source_id": "966:1366",
           "url": "https://anilist.co/anime/966",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -20147,7 +20147,7 @@
           "provider": "anilist",
           "source_id": "8687:946",
           "url": "https://anilist.co/anime/8687",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -20179,7 +20179,7 @@
           "provider": "anilist",
           "source_id": "195571:11",
           "url": "https://anilist.co/anime/195571",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -20211,7 +20211,7 @@
           "provider": "anilist",
           "source_id": "235:1224",
           "url": "https://anilist.co/anime/235",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -20243,7 +20243,7 @@
           "provider": "anilist",
           "source_id": "212799:12",
           "url": "https://anilist.co/anime/212799",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -20275,7 +20275,7 @@
           "provider": "anilist",
           "source_id": "195604:12",
           "url": "https://anilist.co/anime/195604",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -20307,7 +20307,7 @@
           "provider": "anilist",
           "source_id": "199007:11",
           "url": "https://anilist.co/anime/199007",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -20339,7 +20339,7 @@
           "provider": "anilist",
           "source_id": "209562:12",
           "url": "https://anilist.co/anime/209562",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -20371,7 +20371,7 @@
           "provider": "anilist",
           "source_id": "203473:11",
           "url": "https://anilist.co/anime/203473",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -20403,7 +20403,7 @@
           "provider": "anilist",
           "source_id": "191656:11",
           "url": "https://anilist.co/anime/191656",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -20435,7 +20435,7 @@
           "provider": "anilist",
           "source_id": "209872:12",
           "url": "https://anilist.co/anime/209872",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -20467,7 +20467,7 @@
           "provider": "anilist",
           "source_id": "202250:12",
           "url": "https://anilist.co/anime/202250",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -20499,7 +20499,7 @@
           "provider": "anilist",
           "source_id": "218011:12",
           "url": "https://anilist.co/anime/218011",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -20531,7 +20531,7 @@
           "provider": "anilist",
           "source_id": "204269:37",
           "url": "https://anilist.co/anime/204269",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -20563,7 +20563,7 @@
           "provider": "anilist",
           "source_id": "213298:12",
           "url": "https://anilist.co/anime/213298",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -20595,7 +20595,7 @@
           "provider": "anilist",
           "source_id": "185646:89",
           "url": "https://anilist.co/anime/185646",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -20627,7 +20627,7 @@
           "provider": "anilist",
           "source_id": "202957:46",
           "url": "https://anilist.co/anime/202957",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -20659,7 +20659,7 @@
           "provider": "anilist",
           "source_id": "216860:12",
           "url": "https://anilist.co/anime/216860",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -20691,7 +20691,7 @@
           "provider": "anilist",
           "source_id": "206523:38",
           "url": "https://anilist.co/anime/206523",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -20723,7 +20723,7 @@
           "provider": "anilist",
           "source_id": "217787:12",
           "url": "https://anilist.co/anime/217787",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -20755,7 +20755,7 @@
           "provider": "anilist",
           "source_id": "189123:11",
           "url": "https://anilist.co/anime/189123",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -20787,7 +20787,7 @@
           "provider": "anilist",
           "source_id": "191788:12",
           "url": "https://anilist.co/anime/191788",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -20819,7 +20819,7 @@
           "provider": "anilist",
           "source_id": "213657:11",
           "url": "https://anilist.co/anime/213657",
-          "checked_at": "2026-12-06T08:08:06Z",
+          "checked_at": "2026-12-06T20:54:34Z",
           "authority": "aggregator"
         }
       ],
@@ -20830,6 +20830,486 @@
         "series_id": "anilist:213657",
         "episode_id": "11",
         "episode_label": "第 11 集",
+        "channel": "anilist-schedule"
+      }
+    },
+    {
+      "id": "849011ce-be81-4917-9009-7a362e9a9ba7",
+      "category": "anime",
+      "event_type": "episode_airing",
+      "title": "ダイヤのA actⅡ -Second Season- 第2クール · 第 11 集",
+      "description": "AniList 社区汇总的播出预告，可能调整；并非日本电视台官方首播保证。",
+      "status": "confirmed",
+      "schedule_state": "scheduled",
+      "time_kind": "datetime",
+      "start": "2026-12-20T17:30:00+09:00",
+      "end": null,
+      "timezone": "Asia/Tokyo",
+      "url": "https://anilist.co/anime/213658",
+      "sources": [
+        {
+          "provider": "anilist",
+          "source_id": "213658:11",
+          "url": "https://anilist.co/anime/213658",
+          "checked_at": "2026-12-06T20:54:34Z",
+          "authority": "aggregator"
+        }
+      ],
+      "revision": 0,
+      "created_at": "2026-12-06T20:54:34Z",
+      "updated_at": "2026-12-06T20:54:34Z",
+      "anime": {
+        "series_id": "anilist:213658",
+        "episode_id": "11",
+        "episode_label": "第 11 集",
+        "channel": "anilist-schedule"
+      }
+    },
+    {
+      "id": "b7010db7-92cc-4917-a9f1-acc731f7189d",
+      "category": "anime",
+      "event_type": "episode_airing",
+      "title": "サザエさん · 第 2863 集",
+      "description": "AniList 社区汇总的播出预告，可能调整；并非日本电视台官方首播保证。",
+      "status": "confirmed",
+      "schedule_state": "scheduled",
+      "time_kind": "datetime",
+      "start": "2026-12-20T18:30:00+09:00",
+      "end": null,
+      "timezone": "Asia/Tokyo",
+      "url": "https://anilist.co/anime/2406",
+      "sources": [
+        {
+          "provider": "anilist",
+          "source_id": "2406:2863",
+          "url": "https://anilist.co/anime/2406",
+          "checked_at": "2026-12-06T20:54:34Z",
+          "authority": "aggregator"
+        }
+      ],
+      "revision": 0,
+      "created_at": "2026-12-06T20:54:34Z",
+      "updated_at": "2026-12-06T20:54:34Z",
+      "anime": {
+        "series_id": "anilist:2406",
+        "episode_id": "2863",
+        "episode_label": "第 2863 集",
+        "channel": "anilist-schedule"
+      }
+    },
+    {
+      "id": "8c1711c2-ebb8-48c4-a160-7c29113f4315",
+      "category": "anime",
+      "event_type": "episode_airing",
+      "title": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい · 第 12 集",
+      "description": "AniList 社区汇总的播出预告，可能调整；并非日本电视台官方首播保证。",
+      "status": "confirmed",
+      "schedule_state": "scheduled",
+      "time_kind": "datetime",
+      "start": "2026-12-20T21:30:00+09:00",
+      "end": null,
+      "timezone": "Asia/Tokyo",
+      "url": "https://anilist.co/anime/186541",
+      "sources": [
+        {
+          "provider": "anilist",
+          "source_id": "186541:12",
+          "url": "https://anilist.co/anime/186541",
+          "checked_at": "2026-12-06T20:54:34Z",
+          "authority": "aggregator"
+        }
+      ],
+      "revision": 0,
+      "created_at": "2026-12-06T20:54:34Z",
+      "updated_at": "2026-12-06T20:54:34Z",
+      "anime": {
+        "series_id": "anilist:186541",
+        "episode_id": "12",
+        "episode_label": "第 12 集",
+        "channel": "anilist-schedule"
+      }
+    },
+    {
+      "id": "380a9149-652c-4590-8688-ceee0be7cffe",
+      "category": "anime",
+      "event_type": "episode_airing",
+      "title": "おじさんはカワイイものがお好き。 · 第 12 集",
+      "description": "AniList 社区汇总的播出预告，可能调整；并非日本电视台官方首播保证。",
+      "status": "confirmed",
+      "schedule_state": "scheduled",
+      "time_kind": "datetime",
+      "start": "2026-12-20T22:00:00+09:00",
+      "end": null,
+      "timezone": "Asia/Tokyo",
+      "url": "https://anilist.co/anime/202079",
+      "sources": [
+        {
+          "provider": "anilist",
+          "source_id": "202079:12",
+          "url": "https://anilist.co/anime/202079",
+          "checked_at": "2026-12-06T20:54:34Z",
+          "authority": "aggregator"
+        }
+      ],
+      "revision": 0,
+      "created_at": "2026-12-06T20:54:34Z",
+      "updated_at": "2026-12-06T20:54:34Z",
+      "anime": {
+        "series_id": "anilist:202079",
+        "episode_id": "12",
+        "episode_label": "第 12 集",
+        "channel": "anilist-schedule"
+      }
+    },
+    {
+      "id": "bd93f5e7-c33b-4a4c-b7b6-f538849b467a",
+      "category": "anime",
+      "event_type": "episode_airing",
+      "title": "魔法の姉妹ルルットリリィ 第2クール · 第 12 集",
+      "description": "AniList 社区汇总的播出预告，可能调整；并非日本电视台官方首播保证。",
+      "status": "confirmed",
+      "schedule_state": "scheduled",
+      "time_kind": "datetime",
+      "start": "2026-12-20T22:30:00+09:00",
+      "end": null,
+      "timezone": "Asia/Tokyo",
+      "url": "https://anilist.co/anime/209032",
+      "sources": [
+        {
+          "provider": "anilist",
+          "source_id": "209032:12",
+          "url": "https://anilist.co/anime/209032",
+          "checked_at": "2026-12-06T20:54:34Z",
+          "authority": "aggregator"
+        }
+      ],
+      "revision": 0,
+      "created_at": "2026-12-06T20:54:34Z",
+      "updated_at": "2026-12-06T20:54:34Z",
+      "anime": {
+        "series_id": "anilist:209032",
+        "episode_id": "12",
+        "episode_label": "第 12 集",
+        "channel": "anilist-schedule"
+      }
+    },
+    {
+      "id": "fef1fb90-9e66-4f09-92d3-5cd8cd733d06",
+      "category": "anime",
+      "event_type": "episode_airing",
+      "title": "TANK CHAIR-戦車椅子- · 第 12 集",
+      "description": "AniList 社区汇总的播出预告，可能调整；并非日本电视台官方首播保证。",
+      "status": "confirmed",
+      "schedule_state": "scheduled",
+      "time_kind": "datetime",
+      "start": "2026-12-20T23:00:00+09:00",
+      "end": null,
+      "timezone": "Asia/Tokyo",
+      "url": "https://anilist.co/anime/209499",
+      "sources": [
+        {
+          "provider": "anilist",
+          "source_id": "209499:12",
+          "url": "https://anilist.co/anime/209499",
+          "checked_at": "2026-12-06T20:54:34Z",
+          "authority": "aggregator"
+        }
+      ],
+      "revision": 0,
+      "created_at": "2026-12-06T20:54:34Z",
+      "updated_at": "2026-12-06T20:54:34Z",
+      "anime": {
+        "series_id": "anilist:209499",
+        "episode_id": "12",
+        "episode_label": "第 12 集",
+        "channel": "anilist-schedule"
+      }
+    },
+    {
+      "id": "5e57ca4f-884c-4f3e-819f-7d03deecc3a7",
+      "category": "anime",
+      "event_type": "episode_airing",
+      "title": "ドラゴンボール超 ビルス · 第 11 集",
+      "description": "AniList 社区汇总的播出预告，可能调整；并非日本电视台官方首播保证。",
+      "status": "confirmed",
+      "schedule_state": "scheduled",
+      "time_kind": "datetime",
+      "start": "2026-12-20T23:15:00+09:00",
+      "end": null,
+      "timezone": "Asia/Tokyo",
+      "url": "https://anilist.co/anime/206814",
+      "sources": [
+        {
+          "provider": "anilist",
+          "source_id": "206814:11",
+          "url": "https://anilist.co/anime/206814",
+          "checked_at": "2026-12-06T20:54:34Z",
+          "authority": "aggregator"
+        }
+      ],
+      "revision": 0,
+      "created_at": "2026-12-06T20:54:34Z",
+      "updated_at": "2026-12-06T20:54:34Z",
+      "anime": {
+        "series_id": "anilist:206814",
+        "episode_id": "11",
+        "episode_label": "第 11 集",
+        "channel": "anilist-schedule"
+      }
+    },
+    {
+      "id": "452ad6ef-9640-4b9d-b708-1db26bd6c4f9",
+      "category": "anime",
+      "event_type": "episode_airing",
+      "title": "信者ゼロの女神サマと始める異世界攻略 · 第 11 集",
+      "description": "AniList 社区汇总的播出预告，可能调整；并非日本电视台官方首播保证。",
+      "status": "confirmed",
+      "schedule_state": "scheduled",
+      "time_kind": "datetime",
+      "start": "2026-12-20T23:30:00+09:00",
+      "end": null,
+      "timezone": "Asia/Tokyo",
+      "url": "https://anilist.co/anime/205896",
+      "sources": [
+        {
+          "provider": "anilist",
+          "source_id": "205896:11",
+          "url": "https://anilist.co/anime/205896",
+          "checked_at": "2026-12-06T20:54:34Z",
+          "authority": "aggregator"
+        }
+      ],
+      "revision": 0,
+      "created_at": "2026-12-06T20:54:34Z",
+      "updated_at": "2026-12-06T20:54:34Z",
+      "anime": {
+        "series_id": "anilist:205896",
+        "episode_id": "11",
+        "episode_label": "第 11 集",
+        "channel": "anilist-schedule"
+      }
+    },
+    {
+      "id": "ac4811bc-b7ff-4ef1-95d3-db084e62b7eb",
+      "category": "anime",
+      "event_type": "episode_airing",
+      "title": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった · 第 12 集",
+      "description": "AniList 社区汇总的播出预告，可能调整；并非日本电视台官方首播保证。",
+      "status": "confirmed",
+      "schedule_state": "scheduled",
+      "time_kind": "datetime",
+      "start": "2026-12-20T23:30:00+09:00",
+      "end": null,
+      "timezone": "Asia/Tokyo",
+      "url": "https://anilist.co/anime/200455",
+      "sources": [
+        {
+          "provider": "anilist",
+          "source_id": "200455:12",
+          "url": "https://anilist.co/anime/200455",
+          "checked_at": "2026-12-06T20:54:34Z",
+          "authority": "aggregator"
+        }
+      ],
+      "revision": 0,
+      "created_at": "2026-12-06T20:54:34Z",
+      "updated_at": "2026-12-06T20:54:34Z",
+      "anime": {
+        "series_id": "anilist:200455",
+        "episode_id": "12",
+        "episode_label": "第 12 集",
+        "channel": "anilist-schedule"
+      }
+    },
+    {
+      "id": "fba6f59e-c3ce-4c55-b474-b87172e8bac2",
+      "category": "anime",
+      "event_type": "episode_airing",
+      "title": "ホテル・インヒューマンズ 第2期 · 第 12 集",
+      "description": "AniList 社区汇总的播出预告，可能调整；并非日本电视台官方首播保证。",
+      "status": "confirmed",
+      "schedule_state": "scheduled",
+      "time_kind": "datetime",
+      "start": "2026-12-20T23:45:00+09:00",
+      "end": null,
+      "timezone": "Asia/Tokyo",
+      "url": "https://anilist.co/anime/199426",
+      "sources": [
+        {
+          "provider": "anilist",
+          "source_id": "199426:12",
+          "url": "https://anilist.co/anime/199426",
+          "checked_at": "2026-12-06T20:54:34Z",
+          "authority": "aggregator"
+        }
+      ],
+      "revision": 0,
+      "created_at": "2026-12-06T20:54:34Z",
+      "updated_at": "2026-12-06T20:54:34Z",
+      "anime": {
+        "series_id": "anilist:199426",
+        "episode_id": "12",
+        "episode_label": "第 12 集",
+        "channel": "anilist-schedule"
+      }
+    },
+    {
+      "id": "ee939451-f58d-40e7-9794-1187fd155f93",
+      "category": "anime",
+      "event_type": "episode_airing",
+      "title": "彼方から · 第 12 集",
+      "description": "AniList 社区汇总的播出预告，可能调整；并非日本电视台官方首播保证。",
+      "status": "confirmed",
+      "schedule_state": "scheduled",
+      "time_kind": "datetime",
+      "start": "2026-12-21T00:00:00+09:00",
+      "end": null,
+      "timezone": "Asia/Tokyo",
+      "url": "https://anilist.co/anime/209463",
+      "sources": [
+        {
+          "provider": "anilist",
+          "source_id": "209463:12",
+          "url": "https://anilist.co/anime/209463",
+          "checked_at": "2026-12-06T20:54:34Z",
+          "authority": "aggregator"
+        }
+      ],
+      "revision": 0,
+      "created_at": "2026-12-06T20:54:34Z",
+      "updated_at": "2026-12-06T20:54:34Z",
+      "anime": {
+        "series_id": "anilist:209463",
+        "episode_id": "12",
+        "episode_label": "第 12 集",
+        "channel": "anilist-schedule"
+      }
+    },
+    {
+      "id": "04bf7d3c-85a9-4756-b990-b358f48b840d",
+      "category": "anime",
+      "event_type": "episode_airing",
+      "title": "彼女の友達 · 第 12 集",
+      "description": "AniList 社区汇总的播出预告，可能调整；并非日本电视台官方首播保证。",
+      "status": "confirmed",
+      "schedule_state": "scheduled",
+      "time_kind": "datetime",
+      "start": "2026-12-21T01:05:00+09:00",
+      "end": null,
+      "timezone": "Asia/Tokyo",
+      "url": "https://anilist.co/anime/211877",
+      "sources": [
+        {
+          "provider": "anilist",
+          "source_id": "211877:12",
+          "url": "https://anilist.co/anime/211877",
+          "checked_at": "2026-12-06T20:54:34Z",
+          "authority": "aggregator"
+        }
+      ],
+      "revision": 0,
+      "created_at": "2026-12-06T20:54:34Z",
+      "updated_at": "2026-12-06T20:54:34Z",
+      "anime": {
+        "series_id": "anilist:211877",
+        "episode_id": "12",
+        "episode_label": "第 12 集",
+        "channel": "anilist-schedule"
+      }
+    },
+    {
+      "id": "9ff01fbb-ffeb-4371-8f57-9ff7ad1d3cb3",
+      "category": "anime",
+      "event_type": "episode_airing",
+      "title": "彼女の友達 ミニアニメ劇場 · 第 12 集",
+      "description": "AniList 社区汇总的播出预告，可能调整；并非日本电视台官方首播保证。",
+      "status": "confirmed",
+      "schedule_state": "scheduled",
+      "time_kind": "datetime",
+      "start": "2026-12-21T01:17:00+09:00",
+      "end": null,
+      "timezone": "Asia/Tokyo",
+      "url": "https://anilist.co/anime/217782",
+      "sources": [
+        {
+          "provider": "anilist",
+          "source_id": "217782:12",
+          "url": "https://anilist.co/anime/217782",
+          "checked_at": "2026-12-06T20:54:34Z",
+          "authority": "aggregator"
+        }
+      ],
+      "revision": 0,
+      "created_at": "2026-12-06T20:54:34Z",
+      "updated_at": "2026-12-06T20:54:34Z",
+      "anime": {
+        "series_id": "anilist:217782",
+        "episode_id": "12",
+        "episode_label": "第 12 集",
+        "channel": "anilist-schedule"
+      }
+    },
+    {
+      "id": "46b54b2b-9058-4a64-8d19-d495f0014f4e",
+      "category": "anime",
+      "event_type": "episode_airing",
+      "title": "ダークサモナーとデキている · 第 12 集",
+      "description": "AniList 社区汇总的播出预告，可能调整；并非日本电视台官方首播保证。",
+      "status": "confirmed",
+      "schedule_state": "scheduled",
+      "time_kind": "datetime",
+      "start": "2026-12-21T01:20:00+09:00",
+      "end": null,
+      "timezone": "Asia/Tokyo",
+      "url": "https://anilist.co/anime/208025",
+      "sources": [
+        {
+          "provider": "anilist",
+          "source_id": "208025:12",
+          "url": "https://anilist.co/anime/208025",
+          "checked_at": "2026-12-06T20:54:34Z",
+          "authority": "aggregator"
+        }
+      ],
+      "revision": 0,
+      "created_at": "2026-12-06T20:54:34Z",
+      "updated_at": "2026-12-06T20:54:34Z",
+      "anime": {
+        "series_id": "anilist:208025",
+        "episode_id": "12",
+        "episode_label": "第 12 集",
+        "channel": "anilist-schedule"
+      }
+    },
+    {
+      "id": "c63e78c7-c202-4658-96d9-2cec60de7ebd",
+      "category": "anime",
+      "event_type": "episode_airing",
+      "title": "JKダークサモナーとデキ。。。。。。でいない!? · 第 12 集",
+      "description": "AniList 社区汇总的播出预告，可能调整；并非日本电视台官方首播保证。",
+      "status": "confirmed",
+      "schedule_state": "scheduled",
+      "time_kind": "datetime",
+      "start": "2026-12-21T03:00:00+09:00",
+      "end": null,
+      "timezone": "Asia/Tokyo",
+      "url": "https://anilist.co/anime/218217",
+      "sources": [
+        {
+          "provider": "anilist",
+          "source_id": "218217:12",
+          "url": "https://anilist.co/anime/218217",
+          "checked_at": "2026-12-06T20:54:34Z",
+          "authority": "aggregator"
+        }
+      ],
+      "revision": 0,
+      "created_at": "2026-12-06T20:54:34Z",
+      "updated_at": "2026-12-06T20:54:34Z",
+      "anime": {
+        "series_id": "anilist:218217",
+        "episode_id": "12",
+        "episode_label": "第 12 集",
         "channel": "anilist-schedule"
       }
     }
