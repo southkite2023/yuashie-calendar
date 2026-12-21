@@ -2,6 +2,16 @@
   "schema_version": 1,
   "entries": [
     {
+      "anilist_id": 21,
+      "native_title": "ONE PIECE",
+      "zh_hans": null,
+      "source": "none",
+      "source_url": null,
+      "revision": 0,
+      "updated_at": "2026-12-21T06:16:29Z",
+      "checked_at": "2026-12-21T06:16:29Z"
+    },
+    {
       "anilist_id": 235,
       "native_title": "名探偵コナン",
       "zh_hans": null,
@@ -190,6 +200,16 @@
       "revision": 0,
       "updated_at": "2026-10-30T03:11:14Z",
       "checked_at": "2026-12-12T06:08:20Z"
+    },
+    {
+      "anilist_id": 186741,
+      "native_title": "姫騎士様のヒモ",
+      "zh_hans": "公主骑士的小白脸",
+      "source": "bangumi",
+      "source_url": "https://bgm.tv/subject/537727",
+      "revision": 1,
+      "updated_at": "2026-12-21T06:16:29Z",
+      "checked_at": "2026-12-21T06:16:29Z"
     },
     {
       "anilist_id": 186742,
@@ -510,6 +530,16 @@
       "revision": 0,
       "updated_at": "2026-10-30T03:13:25Z",
       "checked_at": "2026-11-27T09:02:30Z"
+    },
+    {
+      "anilist_id": 206798,
+      "native_title": "同居している剣聖の女師匠が可愛すぎて毎日幸せです",
+      "zh_hans": "与可爱剑圣女师傅的幸福同居生活",
+      "source": "bangumi",
+      "source_url": "https://bgm.tv/subject/622045",
+      "revision": 1,
+      "updated_at": "2026-12-21T06:16:29Z",
+      "checked_at": "2026-12-21T06:16:29Z"
     },
     {
       "anilist_id": 206814,
@@ -920,6 +950,16 @@
       "revision": 1,
       "updated_at": "2026-12-14T03:58:42Z",
       "checked_at": "2026-12-14T03:58:42Z"
+    },
+    {
+      "anilist_id": 219621,
+      "native_title": "はぐれアイドル 地獄変",
+      "zh_hans": null,
+      "source": "none",
+      "source_url": null,
+      "revision": 0,
+      "updated_at": "2026-12-21T06:16:29Z",
+      "checked_at": "2026-12-21T06:16:29Z"
     }
   ]
 }
