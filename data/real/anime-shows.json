@@ -86,6 +86,12 @@
       "season_year": 2026
     },
     {
+      "id": 183960,
+      "title": "異世界マンチキン ―HP1のままで最強最速ダンジョン攻略―",
+      "season": "WINTER",
+      "season_year": 2027
+    },
+    {
       "id": 185646,
       "title": "コウペンちゃん",
       "season": "SPRING",
@@ -156,6 +162,12 @@
       "title": "アオアシ 第2期",
       "season": "FALL",
       "season_year": 2026
+    },
+    {
+      "id": 194030,
+      "title": "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ",
+      "season": "WINTER",
+      "season_year": 2027
     },
     {
       "id": 194207,
@@ -242,6 +254,12 @@
       "season_year": 2026
     },
     {
+      "id": 200578,
+      "title": "一式さんは恋を知りたい。",
+      "season": "WINTER",
+      "season_year": 2027
+    },
+    {
       "id": 202079,
       "title": "おじさんはカワイイものがお好き。",
       "season": "FALL",
@@ -258,6 +276,12 @@
       "title": "名探偵プリキュア！",
       "season": "WINTER",
       "season_year": 2026
+    },
+    {
+      "id": 203116,
+      "title": "カリスマ",
+      "season": "WINTER",
+      "season_year": 2027
     },
     {
       "id": 203275,
@@ -290,10 +314,22 @@
       "season_year": 2026
     },
     {
+      "id": 204579,
+      "title": "地雷なんですか？地原さん",
+      "season": "WINTER",
+      "season_year": 2027
+    },
+    {
       "id": 204650,
       "title": "桃源暗鬼 日光・華厳の滝編",
       "season": "FALL",
       "season_year": 2026
+    },
+    {
+      "id": 205430,
+      "title": "冒険者ライセンスを剥奪されたおっさんだけど、愛娘ができたのでのんびり人生を謳歌する",
+      "season": "WINTER",
+      "season_year": 2027
     },
     {
       "id": 205896,
@@ -506,6 +542,12 @@
       "season_year": 2026
     },
     {
+      "id": 214055,
+      "title": "虎鶫　－ＴＳＵＧＵＭＩ　ＰＲＯＪＥＣＴ－",
+      "season": "WINTER",
+      "season_year": 2027
+    },
+    {
       "id": 214536,
       "title": "カードファイト!! ヴァンガード Divinez 運命星戦編",
       "season": "FALL",
@@ -528,6 +570,12 @@
       "title": "ねずみくんのチョッキ (TV) 第2期",
       "season": "FALL",
       "season_year": 2026
+    },
+    {
+      "id": 216404,
+      "title": "アオハル・ワンスモア",
+      "season": "WINTER",
+      "season_year": 2027
     },
     {
       "id": 216557,
@@ -628,6 +676,18 @@
     {
       "id": 219621,
       "title": "はぐれアイドル 地獄変",
+      "season": "WINTER",
+      "season_year": 2027
+    },
+    {
+      "id": 219866,
+      "title": "異世界道楽に飽きたら",
+      "season": "WINTER",
+      "season_year": 2027
+    },
+    {
+      "id": 220422,
+      "title": "モブ顔令嬢～乙女ゲー世界の悪役令嬢に転生したのにどうしてこうなった～",
       "season": "WINTER",
       "season_year": 2027
     }
