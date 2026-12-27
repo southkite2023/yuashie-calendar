@@ -686,6 +686,12 @@
       "season_year": 2026
     },
     {
+      "id": 215695,
+      "title": "こまどり モフモフパレード",
+      "season": "WINTER",
+      "season_year": 2027
+    },
+    {
       "id": 216404,
       "title": "アオハル・ワンスモア",
       "season": "WINTER",
@@ -782,6 +788,12 @@
       "season_year": 2026
     },
     {
+      "id": 219505,
+      "title": "ペロペロ★スパ～クルズ",
+      "season": "WINTER",
+      "season_year": 2027
+    },
+    {
       "id": 219548,
       "title": "スピリットサークル",
       "season": "WINTER",
@@ -796,6 +808,12 @@
     {
       "id": 219866,
       "title": "異世界道楽に飽きたら",
+      "season": "WINTER",
+      "season_year": 2027
+    },
+    {
+      "id": 220004,
+      "title": "じょせまる",
       "season": "WINTER",
       "season_year": 2027
     },
